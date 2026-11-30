@@ -9,4 +9,4 @@ model = ChatOpenAI(
 )
 
 res = model.invoke("什么是微调")
-print(res)
+print(res) 
